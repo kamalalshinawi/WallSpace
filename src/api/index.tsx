@@ -1,14 +1,21 @@
-const API_KEY = '6phxhEProtdpaYxyIo9zbXezEdUd11ocjvjFRu0rMkdypeMmpWNhnFji';
-const BASE_URL = 'https://api.pexels.com/v1';
+import Config from 'react-native-config';
+
+if (!Config.API_KEY) {
+  throw new Error('API_KEY is missing in .env');
+}
+
 const headers = {
-  Authorization: API_KEY,
+  Authorization: Config.API_KEY,
 };
 
 export const fetchTrendingWallpapers = async (page: number) => {
   try {
-    const res = await fetch(`${BASE_URL}/curated?page=${page}&per_page=20`, {
-      headers,
-    });
+    const res = await fetch(
+      `${Config.BASE_URL}/curated?page=${page}&per_page=20`,
+      {
+        headers,
+      },
+    );
     const data = await res.json();
     return data;
   } catch (error: any) {
@@ -22,7 +29,7 @@ export const fetchCategoryWallpapers = async (
 ) => {
   try {
     const res = await fetch(
-      `${BASE_URL}/search?query=${query}&page=${pageParam}&per_page=20`,
+      `${Config.BASE_URL}/search?query=${query}&page=${pageParam}&per_page=20`,
       { headers },
     );
     const data = await res.json();
