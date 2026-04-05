@@ -1,8 +1,13 @@
-import Config from 'react-native-config';
+// import Config from 'react-native-config';
 
-if (!Config.API_KEY) {
-  throw new Error('API_KEY is missing in .env');
-}
+// if (!Config.API_KEY) {
+//   throw new Error('API_KEY is missing in .env');
+// }
+
+const Config = {
+  API_KEY: '',
+  BASE_URL: 'https://api.pexels.com/v1',
+};
 
 const headers = {
   Authorization: Config.API_KEY,
