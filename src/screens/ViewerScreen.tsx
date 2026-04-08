@@ -1,9 +1,11 @@
 import { StackScreenProps } from '@react-navigation/stack';
 import {
   ActivityIndicator,
+  Alert,
   Animated,
   Easing,
   Image,
+  Linking,
   Platform,
   Pressable,
   StyleSheet,
@@ -24,10 +26,7 @@ import {
 } from 'react-native-safe-area-context';
 import { ZoomableImage } from '../components/ZoomableImage';
 import SelectorModal from '../components/SelectorModal';
-import {
-  downloadWallpaperAndroid,
-  downloadWallpaperIOS,
-} from '../utils/WallpaperDownload';
+import { downloadWallpaper } from '../utils/WallpaperDownload';
 import Toast from 'react-native-toast-message';
 
 type ViewerScreenProps = StackScreenProps<RootStackParamList, 'ViewerScreen'>;
@@ -72,35 +71,47 @@ export const ViewerScreen = ({ navigation, route }: ViewerScreenProps) => {
   };
 
   const handleDownload = () => {
-    if (Platform.OS === 'android') {
-      setDownloading(true);
-      setProgress(0);
-      downloadWallpaperAndroid({
-        url: imgData.src.original,
-        onProgress: p => {
-          setProgress(p);
+    setDownloading(true);
+    setProgress(0);
+    downloadWallpaper({
+      url: imgData.src.original,
+      onProgress: p => {
+        setProgress(p);
+      },
+      onComplete: () => {
+        setDownloading(false);
+        setProgress(1);
+        Toast.show({
+          type: 'success',
+          text1: 'Download Complete',
+          text2: 'Wallpaper downloaded successfully',
+        });
+      },
+      onError: () => {
+        setDownloading(false);
+        Toast.show({
+          type: 'error',
+          text1: 'Download Failed!',
+          text2: 'Something went wrong!',
+        });
+      },
+    });
+  };
+
+  //For iOS only
+  const setWallpaperAlert = () => {
+    Alert.alert(
+      'Almost there!',
+      'To set this wallpaper in iOS:\n1. Download the image\n2. Open it in Photos app\n3. Tap Share → Use as Wallpaper',
+      [
+        {
+          text: 'Download & Continue',
+          onPress: handleDownload,
+          isPreferred: true,
         },
-        onComplete: () => {
-          setDownloading(false);
-          setProgress(1);
-          Toast.show({
-            type: 'success',
-            text1: 'Download Complete',
-            text2: 'Wallpaper downloaded successfully',
-          });
-        },
-        onError: () => {
-          setDownloading(false);
-          Toast.show({
-            type: 'error',
-            text1: 'Download Failed!',
-            text2: 'Something went wrong!',
-          });
-        },
-      });
-    } else {
-      downloadWallpaperIOS(imgData.src.original);
-    }
+        { text: 'Cancel', style: 'cancel' },
+      ],
+    );
   };
 
   return (
@@ -215,7 +226,11 @@ export const ViewerScreen = ({ navigation, route }: ViewerScreenProps) => {
           />
           <Pressable
             style={styles.bottomBtnStyle}
-            onPress={() => setSelectorModalVisible(true)}
+            onPress={() =>
+              Platform.OS === 'ios'
+                ? setWallpaperAlert()
+                : setSelectorModalVisible(true)
+            }
           >
             <Icon name="image" size={24} color={'white'} />
             <Text style={styles.bottomBtnText}>Set</Text>
