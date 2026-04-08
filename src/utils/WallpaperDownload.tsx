@@ -29,27 +29,37 @@ const requestPermission = async () => {
   return true;
 };
 
-export const downloadWallpaperAndroid = async ({
+interface DownloadProps {
+  url: string;
+  onProgress?: (progress: number) => void;
+  onComplete?: () => void;
+  onError?: (error?: any) => void;
+}
+
+export const downloadWallpaper = async ({
   url,
   onComplete,
   onError,
   onProgress,
-}: {
-  url: string;
-  onProgress?: (progress: number) => void;
-  onComplete?: () => void;
-  onError?: () => void;
-}) => {
+}: DownloadProps) => {
   try {
-    const hasPermission = await requestPermission();
-    console.log('Permission granted: ', hasPermission);
-    if (!hasPermission) return;
+    // 1. Android Specific Setup
+    if (Platform.OS === 'android') {
+      const hasPermission = await requestPermission();
+      if (!hasPermission) {
+        console.log('Permission denied');
+        return;
+      }
+      await createFolderIfNotExists();
+    }
 
-    await createFolderIfNotExists();
-
+    // 2. Define Paths
     const fileName = `wall_${Date.now()}.jpg`;
-    const filePath = `${WALLSPACE_DIR}/${fileName}`;
+    const directory =
+      Platform.OS === 'android' ? WALLSPACE_DIR : RNFS.TemporaryDirectoryPath;
+    const filePath = `${directory}/${fileName}`;
 
+    // 3. Execute Download
     const result = await RNFS.downloadFile({
       fromUrl: url,
       toFile: filePath,
@@ -60,34 +70,18 @@ export const downloadWallpaperAndroid = async ({
       progressDivider: 1,
     }).promise;
 
+    // 4. Save to Gallery
     if (result.statusCode === 200) {
-      await CameraRoll.saveAsset(filePath, { type: 'photo' });
-      onComplete?.();
-    } else {
-      onError?.();
-    }
-  } catch (error) {
-    onError?.();
-  }
-};
-
-export const downloadWallpaperIOS = async (url: string) => {
-  try {
-    const fileName = `wall_${Date.now()}.jpg`;
-    const filePath = `${RNFS.TemporaryDirectoryPath}/${fileName}`;
-
-    const result = await RNFS.downloadFile({
-      fromUrl: url,
-      toFile: filePath,
-    }).promise;
-
-    if (result.statusCode === 200) {
-      const savedUrl = await CameraRoll.saveAsset(filePath, {
+      await CameraRoll.saveAsset(filePath, {
         type: 'photo',
         album: 'WallSpace',
       });
+      onComplete?.();
+    } else {
+      throw new Error(`Download failed with status: ${result.statusCode}`);
     }
   } catch (error) {
-    console.log(error);
+    console.error('Download error: ', error);
+    onError?.(error);
   }
 };
