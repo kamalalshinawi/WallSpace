@@ -1,4 +1,4 @@
-import { Text, ImageBackground, Pressable } from 'react-native';
+import { Text, ImageBackground, Pressable, StyleSheet } from 'react-native';
 import React from 'react';
 
 const CategoryItem = ({
@@ -18,30 +18,31 @@ const CategoryItem = ({
       <ImageBackground
         source={{ uri: imgUrl }}
         resizeMode="cover"
-        style={{
-          height: 150,
-          marginBottom: 16,
-          opacity: 0.6,
-          borderRadius: 16,
-          overflow: 'hidden',
-        }}
+        style={styles.image}
       />
-      <Text
-        style={{
-          position: 'absolute',
-          color: '#fff',
-          fontSize: 32,
-          fontWeight: '600',
-          textAlign: 'center',
-          left: 0,
-          right: 0,
-          top: 50,
-        }}
-      >
-        {label}
-      </Text>
+      <Text style={styles.title}>{label}</Text>
     </Pressable>
   );
 };
+
+const styles = StyleSheet.create({
+  image: {
+    height: 150,
+    marginBottom: 16,
+    opacity: 0.6,
+    borderRadius: 16,
+    overflow: 'hidden',
+  },
+  title: {
+    position: 'absolute',
+    color: '#fff',
+    fontSize: 32,
+    fontWeight: '600',
+    textAlign: 'center',
+    left: 0,
+    right: 0,
+    top: 50,
+  },
+});
 
 export default CategoryItem;

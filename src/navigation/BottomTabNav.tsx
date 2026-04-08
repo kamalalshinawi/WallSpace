@@ -35,7 +35,7 @@ export const BottomTabNav = () => {
         component={HomeScreen}
         options={{
           tabBarIcon: ({ focused }) => (
-            <TabIcon focused={focused} title="Home" icon={'home'} />
+            <TabIcon focused={focused} icon={'home'} />
           ),
         }}
       />
@@ -44,7 +44,7 @@ export const BottomTabNav = () => {
         component={CategoriesScreen}
         options={{
           tabBarIcon: ({ focused }) => (
-            <TabIcon focused={focused} title="Categories" icon={'apps'} />
+            <TabIcon focused={focused} icon={'apps'} />
           ),
         }}
       />
@@ -53,7 +53,7 @@ export const BottomTabNav = () => {
         component={FavouritesScreen}
         options={{
           tabBarIcon: ({ focused }) => (
-            <TabIcon focused={focused} title="Favourites" icon={'heart'} />
+            <TabIcon focused={focused} icon={'heart'} />
           ),
         }}
       />
@@ -62,7 +62,7 @@ export const BottomTabNav = () => {
         component={ProfileScreen}
         options={{
           tabBarIcon: ({ focused }) => (
-            <TabIcon focused={focused} title="Profile" icon={'person'} />
+            <TabIcon focused={focused} icon={'person'} />
           ),
         }}
       />

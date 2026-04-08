@@ -25,7 +25,6 @@ export const AboutScreen = ({ navigation }: AboutScreenProps) => {
         <Pressable onPress={() => navigation.goBack()}>
           <Icon name="arrow-left" size={24} color={'white'} />
         </Pressable>
-        {/* <Text style={styles.headerTitle}>About</Text> */}
       </View>
       {/* Hero */}
       <Animated.View entering={FadeInUp.duration(400)} style={styles.hero}>

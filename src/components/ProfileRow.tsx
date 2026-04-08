@@ -1,8 +1,10 @@
 import { Pressable, Text, View, StyleSheet } from 'react-native';
-import Icon from '@react-native-vector-icons/octicons';
+import Octicons, {
+  OcticonsIconName,
+} from '@react-native-vector-icons/octicons';
 
 type Props = {
-  icon: string;
+  icon: OcticonsIconName;
   title: string;
   onPress?: () => void;
 };
@@ -11,11 +13,11 @@ export const ProfileRow = ({ icon, title, onPress }: Props) => {
   return (
     <Pressable style={styles.row} onPress={onPress}>
       <View style={styles.left}>
-        <Icon name={icon} size={20} color="white" />
+        <Octicons name={icon} size={20} color="white" />
         <Text style={styles.title}>{title}</Text>
       </View>
 
-      <Icon name="chevron-right" size={18} color="#A8B5DB" />
+      <Octicons name="chevron-right" size={18} color="#A8B5DB" />
     </Pressable>
   );
 };

@@ -1,15 +1,7 @@
-import { Image, ImageBackground, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import Icon from '@react-native-vector-icons/octicons';
 
-export const TabIcon = ({
-  focused,
-  icon,
-  title,
-}: {
-  focused: boolean;
-  icon: any;
-  title: string;
-}) => {
+export const TabIcon = ({ focused, icon }: { focused: boolean; icon: any }) => {
   return (
     <View style={styles.unfocusedTab}>
       <Icon name={icon} color={focused ? '#fff' : '#666666'} size={24} />
@@ -18,17 +10,6 @@ export const TabIcon = ({
 };
 
 const styles = StyleSheet.create({
-  focusedTab: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    minWidth: 88,
-    height: 64,
-    paddingHorizontal: 14,
-    borderRadius: 999,
-    backgroundColor: '#fff',
-    marginTop: 24,
-  },
   unfocusedTab: {
     width: '100%',
     height: '100%',

@@ -1,6 +1,6 @@
 import { useFocusEffect } from '@react-navigation/native';
-import { useCallback, useEffect, useState } from 'react';
-import { ActivityIndicator, Dimensions, Image } from 'react-native';
+import { useCallback, useState } from 'react';
+import { ActivityIndicator, Dimensions, Image, StyleSheet } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import Animated, {
   useSharedValue,
@@ -120,17 +120,16 @@ export const ZoomableImage = ({ uri }: { uri: string }) => {
         />
       </GestureDetector>
       {loading && (
-        <ActivityIndicator
-          size="large"
-          color="white"
-          style={{
-            position: 'absolute',
-            top: '50%',
-            alignSelf: 'center',
-            // zIndex: 10,
-          }}
-        />
+        <ActivityIndicator size="large" color="white" style={styles.loader} />
       )}
     </>
   );
 };
+
+const styles = StyleSheet.create({
+  loader: {
+    position: 'absolute',
+    top: '50%',
+    alignSelf: 'center',
+  },
+});

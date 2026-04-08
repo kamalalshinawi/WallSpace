@@ -6,7 +6,6 @@ import {
   ImageBackground,
   Dimensions,
   Image,
-  Alert,
   ActivityIndicator,
 } from 'react-native';
 import React, { useState } from 'react';
@@ -107,7 +106,7 @@ const WallpaperPreviewScreen = ({
         </View>
         <View>
           {mode === 'both' ? (
-            <View style={{ flexDirection: 'row', gap: 20, marginTop: 50 }}>
+            <View style={styles.innerContainer}>
               <ImageBackground
                 source={{ uri: imgData.src.portrait }}
                 style={{
@@ -192,16 +191,7 @@ const WallpaperPreviewScreen = ({
         </View>
 
         <Pressable
-          style={{
-            // height: 70,
-            backgroundColor: 'black',
-            paddingVertical: 18,
-            paddingHorizontal: 28,
-            borderRadius: 25,
-            alignSelf: 'center',
-            alignItems: 'center',
-            marginTop: 30,
-          }}
+          style={styles.confirmBtn}
           onPress={() => handleSetWallpaper(imgData.src.original, mode)}
         >
           {loading ? (
@@ -250,7 +240,7 @@ const styles = StyleSheet.create({
   timeContainer: {
     justifyContent: 'center',
     paddingHorizontal: 20,
-    backgroundColor: 'transparent', // or your gradient
+    backgroundColor: 'transparent',
     position: 'absolute',
     top: 60,
     left: 0,
@@ -266,6 +256,16 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: '#fff',
     fontWeight: '500',
+  },
+  innerContainer: { flexDirection: 'row', gap: 20, marginTop: 50 },
+  confirmBtn: {
+    backgroundColor: 'black',
+    paddingVertical: 18,
+    paddingHorizontal: 28,
+    borderRadius: 25,
+    alignSelf: 'center',
+    alignItems: 'center',
+    marginTop: 30,
   },
 });
 

@@ -10,7 +10,7 @@ import {
   TouchableOpacity,
 } from 'react-native';
 import React, { useRef, useState } from 'react';
-import { useInfiniteQuery, useQuery } from '@tanstack/react-query';
+import { useInfiniteQuery } from '@tanstack/react-query';
 import { fetchTrendingWallpapers } from '../../api';
 import { BottomTabScreenProps } from '@react-navigation/bottom-tabs';
 import { bottomTabParamList } from '../../navigation/BottomTabNav';
@@ -70,16 +70,7 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
     <SafeAreaView style={styles.container} edges={['top']}>
       {/* Header */}
       <View style={styles.header}>
-        <Text
-          style={{
-            fontSize: 22,
-            fontWeight: 'bold',
-            color: 'white',
-            textAlign: 'center',
-          }}
-        >
-          WallSpace
-        </Text>
+        <Text style={styles.headerTitle}>WallSpace</Text>
       </View>
 
       {/* Section Title */}
@@ -153,7 +144,6 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: '#202020',
     paddingHorizontal: 20,
-    // paddingTop: 30,
   },
   header: {
     paddingVertical: 15,
@@ -162,6 +152,7 @@ const styles = StyleSheet.create({
     fontSize: 22,
     fontWeight: 'bold',
     color: 'white',
+    textAlign: 'center',
   },
   sectionTitle: {
     fontSize: 18,
@@ -179,7 +170,7 @@ const styles = StyleSheet.create({
     position: 'absolute',
     bottom: 30,
     right: 20,
-    backgroundColor: '#000', // Or your app's primary color
+    backgroundColor: '#000',
     width: 50,
     height: 50,
     borderRadius: 25,
@@ -197,16 +188,16 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
   },
   footerContainer: {
-    paddingVertical: 40, // Give it space so it's not cramped at the bottom
+    paddingVertical: 40,
     alignItems: 'center',
     justifyContent: 'center',
   },
   footerText: {
     fontSize: 14,
-    color: '#666', // Muted gray
+    color: '#666',
     fontWeight: '500',
     letterSpacing: 0.5,
-    fontFamily: 'System', // Or your custom app font
+    fontFamily: 'System',
   },
 });
 

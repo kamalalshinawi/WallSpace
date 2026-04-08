@@ -11,7 +11,7 @@ import {
 } from 'react-native';
 import React, { useRef, useState } from 'react';
 import { StackScreenProps } from '@react-navigation/stack';
-import { useInfiniteQuery, useQuery } from '@tanstack/react-query';
+import { useInfiniteQuery } from '@tanstack/react-query';
 import { fetchCategoryWallpapers } from '../api';
 import { RootStackParamList } from '../navigation/RootNav';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -81,9 +81,7 @@ const CategoryViewerScreen = ({
         <Text style={styles.headerTitle}>{categoryName}</Text>
       </View>
       {isLoading ? (
-        <View
-          style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}
-        >
+        <View style={styles.loaderContainer}>
           <ActivityIndicator size={'large'} />
         </View>
       ) : error ? (
@@ -203,6 +201,7 @@ const styles = StyleSheet.create({
     fontSize: 24,
     fontWeight: 'bold',
   },
+  loaderContainer: { flex: 1, justifyContent: 'center', alignItems: 'center' },
 });
 
 export default CategoryViewerScreen;

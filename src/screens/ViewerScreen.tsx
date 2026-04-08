@@ -5,7 +5,6 @@ import {
   Animated,
   Easing,
   Image,
-  Linking,
   Platform,
   Pressable,
   StyleSheet,
@@ -117,52 +116,31 @@ export const ViewerScreen = ({ navigation, route }: ViewerScreenProps) => {
   return (
     <>
       <SafeAreaView
-        style={{
-          flex: 1,
-          backgroundColor: imgData.avg_color,
-          justifyContent: 'center',
-        }}
+        style={[styles.container, { backgroundColor: imgData.avg_color }]}
       >
         {/* header */}
         <Animated.View
           onLayout={e => {
             setHeaderHeight(e.nativeEvent.layout.height);
           }}
-          style={{
-            width: '100%',
-            backgroundColor: imgData.avg_color,
-            flexDirection: 'row',
-            alignItems: 'center',
-            paddingBottom: 10,
-            paddingHorizontal: 20,
-            paddingTop: insets.top,
-            transform: [{ translateY: headerAnim }],
-            position: 'absolute',
-            top: 0,
-            left: 0,
-            right: 0,
-            zIndex: 1,
-            elevation: 10,
-          }}
+          style={[
+            styles.headerContainer,
+            {
+              backgroundColor: imgData.avg_color,
+              transform: [{ translateY: headerAnim }],
+              paddingTop: insets.top,
+            },
+          ]}
         >
           <Pressable onPress={() => navigation.goBack()}>
             <Icon name="arrow-left" size={24} color={'white'} />
           </Pressable>
-          <View
-            style={{
-              flex: 1,
-              paddingHorizontal: 10,
-            }}
-          >
-            <Text
-              numberOfLines={1}
-              ellipsizeMode="tail"
-              style={{ fontSize: 20, color: 'white', fontWeight: '500' }}
-            >
+          <View style={styles.titleContainer}>
+            <Text numberOfLines={1} ellipsizeMode="tail" style={styles.title}>
               {imgData.alt}
             </Text>
             <Text
-              style={{ fontSize: 16, color: 'white', fontWeight: '400' }}
+              style={styles.subtitle}
               numberOfLines={1}
               ellipsizeMode="tail"
             >
@@ -177,10 +155,7 @@ export const ViewerScreen = ({ navigation, route }: ViewerScreenProps) => {
           />
         </Animated.View>
 
-        <Pressable
-          onPress={toggleBars}
-          // style={{ flex: 1 }}
-        >
+        <Pressable onPress={toggleBars}>
           <Image
             source={{ uri: imgData.src.tiny }}
             style={StyleSheet.absoluteFillObject}
@@ -199,18 +174,14 @@ export const ViewerScreen = ({ navigation, route }: ViewerScreenProps) => {
 
         {/* footer */}
         <Animated.View
-          style={{
-            backgroundColor: imgData.avg_color,
-            width: '100%',
-            paddingTop: 20,
-            position: 'absolute',
-            bottom: 0,
-            flexDirection: 'row',
-            justifyContent: 'space-around',
-            alignItems: 'center',
-            paddingBottom: insets.bottom + 10,
-            transform: [{ translateY: footerAnim }],
-          }}
+          style={[
+            styles.footerContainer,
+            {
+              backgroundColor: imgData.avg_color,
+              paddingBottom: insets.bottom + 10,
+              transform: [{ translateY: footerAnim }],
+            },
+          ]}
         >
           <Pressable style={styles.bottomBtnStyle} onPress={handleDownload}>
             <Icon name="download" size={24} color={'white'} />
@@ -277,5 +248,37 @@ const styles = StyleSheet.create({
     marginTop: 8,
     fontSize: 16,
     fontWeight: '600',
+  },
+  headerContainer: {
+    width: '100%',
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingBottom: 10,
+    paddingHorizontal: 20,
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    zIndex: 1,
+    elevation: 10,
+  },
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+  },
+  titleContainer: {
+    flex: 1,
+    paddingHorizontal: 10,
+  },
+  title: { fontSize: 20, color: 'white', fontWeight: '500' },
+  subtitle: { fontSize: 16, color: 'white', fontWeight: '400' },
+  footerContainer: {
+    width: '100%',
+    paddingTop: 20,
+    position: 'absolute',
+    bottom: 0,
+    flexDirection: 'row',
+    justifyContent: 'space-around',
+    alignItems: 'center',
   },
 });

@@ -13,16 +13,7 @@ const ProfileScreen = ({ navigation }: ProfileScreenProps) => {
     <SafeAreaView style={styles.container}>
       {/* Header */}
       <View style={styles.header}>
-        <Text
-          style={{
-            fontSize: 22,
-            fontWeight: 'bold',
-            color: 'white',
-            textAlign: 'center',
-          }}
-        >
-          Profile
-        </Text>
+        <Text style={styles.headerTitle}>Profile</Text>
       </View>
 
       <View style={styles.section}>
@@ -63,19 +54,7 @@ const ProfileScreen = ({ navigation }: ProfileScreenProps) => {
           }
         />
       </View>
-      <Text
-        style={{
-          position: 'absolute',
-          bottom: 10,
-          color: '#A8B5DB',
-          left: 0,
-          right: 0,
-          textAlign: 'center',
-          opacity: 0.8,
-        }}
-      >
-        WallSpace | v1.0
-      </Text>
+      <Text style={styles.versionText}>WallSpace | v1.0</Text>
     </SafeAreaView>
   );
 };
@@ -93,6 +72,7 @@ const styles = StyleSheet.create({
     fontSize: 22,
     fontWeight: 'bold',
     color: 'white',
+    textAlign: 'center',
   },
   section: {
     marginBottom: 25,
@@ -110,6 +90,15 @@ const styles = StyleSheet.create({
   rowText: {
     color: 'white',
     fontSize: 16,
+  },
+  versionText: {
+    position: 'absolute',
+    bottom: 10,
+    color: '#A8B5DB',
+    left: 0,
+    right: 0,
+    textAlign: 'center',
+    opacity: 0.8,
   },
 });
 

@@ -30,16 +30,7 @@ const FavouritesScreen = ({ navigation }: FavouritesScreenProps) => {
     <SafeAreaView style={styles.container}>
       {/* Header */}
       <View style={styles.header}>
-        <Text
-          style={{
-            fontSize: 22,
-            fontWeight: 'bold',
-            color: 'white',
-            textAlign: 'center',
-          }}
-        >
-          Favourites
-        </Text>
+        <Text style={styles.headerTitle}>Favourites</Text>
       </View>
       <FlatList
         data={wallpaperList}
@@ -77,6 +68,7 @@ const styles = StyleSheet.create({
     fontSize: 22,
     fontWeight: 'bold',
     color: 'white',
+    textAlign: 'center',
   },
   image: {
     width: IMAGE_WIDTH,

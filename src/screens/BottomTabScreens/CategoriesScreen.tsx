@@ -16,16 +16,7 @@ const CategoriesScreen = ({ navigation }: CategoriesScreenProps) => {
     <SafeAreaView style={styles.container} edges={['top']}>
       {/* Header */}
       <View style={styles.header}>
-        <Text
-          style={{
-            fontSize: 22,
-            fontWeight: 'bold',
-            color: 'white',
-            textAlign: 'center',
-          }}
-        >
-          Categories
-        </Text>
+        <Text style={styles.headerTitle}>Categories</Text>
         <FlatList
           data={categoriesList}
           renderItem={({ item }) => (
@@ -60,6 +51,7 @@ const styles = StyleSheet.create({
     fontSize: 22,
     fontWeight: 'bold',
     color: 'white',
+    textAlign: 'center',
   },
 });
 
