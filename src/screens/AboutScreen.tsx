@@ -30,7 +30,7 @@ export const AboutScreen = ({ navigation }: AboutScreenProps) => {
       <Animated.View entering={FadeInUp.duration(400)} style={styles.hero}>
         <Image
           source={require('../../assets/WallSpaceLogo.png')}
-          style={{ width: 100, height: 100 }}
+          style={{ width: 100, height: 100, borderRadius: 16 }}
         />
         <Text style={styles.appName}>WallSpace</Text>
         <Text style={styles.tagline}>Beautiful wallpapers for your device</Text>
