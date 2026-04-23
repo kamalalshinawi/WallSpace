@@ -14,6 +14,7 @@ const FavWallpaperSlice = createSlice({
   initialState: FavWallpaperScliceInitialState,
   reducers: {
     addToFav(state, action: { payload: PexelsPhoto }) {
+      // Prevent duplicates if user taps favourite multiple times quickly
       const exists = state.wallpaperList.some(
         photo => photo.id === action.payload.id,
       );
@@ -22,7 +23,7 @@ const FavWallpaperSlice = createSlice({
         state.wallpaperList.push(action.payload);
       }
     },
-    RemoveFromFav(state, action: { payload: number }) {
+    RemoveFromFav(state, action: { payload: number }) { // payload = photo id
       state.wallpaperList = state.wallpaperList.filter(
         photo => photo.id !== action.payload,
       );

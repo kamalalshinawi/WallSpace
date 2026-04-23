@@ -21,6 +21,11 @@ type SmartImageProps = ImageProps & {
   gestureEnabled?: boolean;
 };
 
+/**
+ * Dual-mode image component used across the whole app.
+ * - gestureEnabled=false (default): grid/list use — respects the `style` prop
+ * - gestureEnabled=true: full-screen viewer — fixed width×height, enables pinch/pan/double-tap zoom
+ */
 export const SmartImage = ({
   gestureEnabled = false,
   style,
@@ -129,6 +134,7 @@ export const SmartImage = ({
     <AnimatedImage
       source={source}
       style={
+        // gestureEnabled: always full-screen (style prop intentionally ignored)
         !gestureEnabled && style ? style : [{ width, height }, animatedStyle]
       }
       {...rest}
