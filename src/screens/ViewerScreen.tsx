@@ -23,7 +23,7 @@ import {
   SafeAreaView,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
-import { ZoomableImage } from '../components/ZoomableImage';
+import { SmartImage } from '../components/SmartImage';
 import SelectorModal from '../components/SelectorModal';
 import { downloadWallpaper } from '../utils/WallpaperDownload';
 import Toast from 'react-native-toast-message';
@@ -161,7 +161,11 @@ export const ViewerScreen = ({ navigation, route }: ViewerScreenProps) => {
             style={StyleSheet.absoluteFillObject}
             blurRadius={10}
           />
-          <ZoomableImage uri={imgData.src.large2x} />
+          <SmartImage
+            source={{ uri: imgData.src.large2x }}
+            resizeMode="contain"
+            gestureEnabled
+          />
         </Pressable>
         {downloading && (
           <View style={styles.overlay}>

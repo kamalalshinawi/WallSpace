@@ -64,7 +64,7 @@ export const AboutScreen = ({ navigation }: AboutScreenProps) => {
 
         <Pressable
           style={styles.row}
-          onPress={() => Linking.openURL('mailto:youremail@email.com')}
+          onPress={() => Linking.openURL('mailto:paragmer2001@gmail.com')}
         >
           <Text style={styles.rowText}>Contact Developer</Text>
           <Icon name="chevron-right" size={18} color="#A8B5DB" />

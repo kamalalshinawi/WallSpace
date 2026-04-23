@@ -17,6 +17,7 @@ import { bottomTabParamList } from '../../navigation/BottomTabNav';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNetwork } from '../../hooks/useNetwork';
 import { Octicons } from '@react-native-vector-icons/octicons';
+import { SmartImage } from '../../components/SmartImage';
 
 const IMAGE_WIDTH = Dimensions.get('window').width / 2 - 30;
 
@@ -77,7 +78,7 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
       <Text style={styles.sectionTitle}>Trending</Text>
 
       {isLoading ? (
-        <ActivityIndicator size={'large'} />
+        <ActivityIndicator size={'large'} color="white" />
       ) : error ? (
         <Text>Unable to fetch wallpapers : {error.message}</Text>
       ) : (
@@ -98,7 +99,7 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
             if (isFetchingNextPage) {
               return (
                 <View style={styles.footerContainer}>
-                  <ActivityIndicator size="large" />
+                  <ActivityIndicator size="large" color="white" />
                 </View>
               );
             }
@@ -121,7 +122,11 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
                   ?.navigate('ViewerScreen', { imgData: item })
               }
             >
-              <Image source={{ uri: item.src.portrait }} style={styles.image} />
+              {/* <Image source={{ uri: item.src.portrait }} style={styles.image} /> */}
+              <SmartImage
+                source={{ uri: item.src.portrait }}
+                style={styles.image}
+              />
             </Pressable>
           )}
         />

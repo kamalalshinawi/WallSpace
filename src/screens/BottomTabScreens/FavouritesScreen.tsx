@@ -14,6 +14,7 @@ import { BottomTabScreenProps } from '@react-navigation/bottom-tabs';
 import { bottomTabParamList } from '../../navigation/BottomTabNav';
 import { EmptyFavourites } from '../../components/EmptyFavourites';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { SmartImage } from '../../components/SmartImage';
 
 const IMAGE_WIDTH = Dimensions.get('window').width / 2 - 30;
 
@@ -27,7 +28,7 @@ const FavouritesScreen = ({ navigation }: FavouritesScreenProps) => {
     (state: IStore) => state.FavWallpaperReducer,
   );
   return (
-    <SafeAreaView style={styles.container}>
+    <SafeAreaView style={styles.container} edges={['top']}>
       {/* Header */}
       <View style={styles.header}>
         <Text style={styles.headerTitle}>Favourites</Text>
@@ -46,7 +47,10 @@ const FavouritesScreen = ({ navigation }: FavouritesScreenProps) => {
                 ?.navigate('ViewerScreen', { imgData: item })
             }
           >
-            <Image source={{ uri: item.src.portrait }} style={styles.image} />
+            <SmartImage
+              source={{ uri: item.src.portrait }}
+              style={styles.image}
+            />
           </Pressable>
         )}
         ListEmptyComponent={<EmptyFavourites />}

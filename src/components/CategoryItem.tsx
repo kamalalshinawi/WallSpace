@@ -1,5 +1,6 @@
 import { Text, ImageBackground, Pressable, StyleSheet } from 'react-native';
 import React from 'react';
+import { SmartImage } from './SmartImage';
 
 const CategoryItem = ({
   imgUrl,
@@ -15,7 +16,7 @@ const CategoryItem = ({
       onPress={onPress}
       style={({ pressed }) => pressed && { opacity: 0.8 }}
     >
-      <ImageBackground
+      <SmartImage
         source={{ uri: imgUrl }}
         resizeMode="cover"
         style={styles.image}

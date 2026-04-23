@@ -1,6 +1,12 @@
-import { useFocusEffect } from '@react-navigation/native';
-import { useCallback, useState } from 'react';
-import { ActivityIndicator, Dimensions, Image, StyleSheet } from 'react-native';
+import { useEffect, useRef, useState } from 'react';
+import {
+  ActivityIndicator,
+  Dimensions,
+  Image,
+  ImageProps,
+  StyleSheet,
+  View,
+} from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import Animated, {
   useSharedValue,
@@ -11,8 +17,19 @@ const { width, height } = Dimensions.get('window');
 
 const AnimatedImage = Animated.createAnimatedComponent(Image);
 
-export const ZoomableImage = ({ uri }: { uri: string }) => {
+type SmartImageProps = ImageProps & {
+  gestureEnabled?: boolean;
+};
+
+export const SmartImage = ({
+  gestureEnabled = false,
+  style,
+  source,
+  ...rest
+}: SmartImageProps) => {
   const [loading, setLoading] = useState(false);
+  const hasLoaded = useRef(false);
+
   const scale = useSharedValue(1);
   const savedScale = useSharedValue(1);
 
@@ -21,6 +38,8 @@ export const ZoomableImage = ({ uri }: { uri: string }) => {
 
   const savedTranslateX = useSharedValue(0);
   const savedTranslateY = useSharedValue(0);
+
+  const uri = (source as { uri?: string })?.uri;
 
   const pinch = Gesture.Pinch()
     .onUpdate(e => {
@@ -74,6 +93,8 @@ export const ZoomableImage = ({ uri }: { uri: string }) => {
   const gesture = Gesture.Simultaneous(pinch, pan, doubleTap);
 
   const animatedStyle = useAnimatedStyle(() => {
+    if (!gestureEnabled) return {};
+
     return {
       transform: [
         { translateX: translateX.value },
@@ -83,53 +104,56 @@ export const ZoomableImage = ({ uri }: { uri: string }) => {
     };
   });
 
-  useFocusEffect(
-    useCallback(() => {
-      let isActive = true;
+  useEffect(() => {
+    if (!uri || hasLoaded.current) return; // 👈 guard
 
-      const loadImage = async () => {
-        setLoading(true);
+    let isMounted = true;
 
-        try {
-          await Image.prefetch(uri);
-        } catch (e) {
-          console.log('Prefetch failed', e);
-        }
+    setLoading(true);
 
-        if (isActive) {
+    Image.prefetch(uri)
+      .catch(() => { })
+      .finally(() => {
+        if (isMounted) {
+          hasLoaded.current = true; // 👈 mark loaded
           setLoading(false);
         }
-      };
+      });
 
-      loadImage();
+    return () => {
+      isMounted = false;
+    };
+  }, [uri]);
 
-      return () => {
-        isActive = false;
-      };
-    }, [uri]),
+  const ImageContent = (
+    <AnimatedImage
+      source={source}
+      style={
+        !gestureEnabled && style ? style : [{ width, height }, animatedStyle]
+      }
+      {...rest}
+    />
   );
 
   return (
-    <>
-      <GestureDetector gesture={gesture}>
-        <AnimatedImage
-          key={uri}
-          source={{ uri }}
-          resizeMode={'contain'}
-          style={[{ width, height }, animatedStyle]}
-        />
-      </GestureDetector>
-      {loading && (
-        <ActivityIndicator size="large" color="white" style={styles.loader} />
+    <View>
+      {gestureEnabled ? (
+        <GestureDetector gesture={gesture}>{ImageContent}</GestureDetector>
+      ) : (
+        ImageContent
       )}
-    </>
+
+      {loading && (
+        <ActivityIndicator size={gestureEnabled ? "large" : 'small'} color="white" style={styles.loader} />
+      )}
+    </View>
   );
 };
 
 const styles = StyleSheet.create({
   loader: {
-    position: 'absolute',
-    top: '50%',
-    alignSelf: 'center',
+    ...StyleSheet.absoluteFillObject,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
 });

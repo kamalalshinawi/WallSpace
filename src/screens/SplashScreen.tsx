@@ -99,6 +99,7 @@ const styles = StyleSheet.create({
   logo: {
     width: 220,
     height: 220,
+    borderRadius: 48,
   },
   title: {
     color: 'white',

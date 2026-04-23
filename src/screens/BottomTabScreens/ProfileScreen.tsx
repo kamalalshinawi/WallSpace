@@ -36,7 +36,7 @@ const ProfileScreen = ({ navigation }: ProfileScreenProps) => {
         <ProfileRow
           icon="mail"
           title="Send Feedback"
-          onPress={() => Linking.openURL('mailto:test@yopmail.com')}
+          onPress={() => Linking.openURL('mailto:paragmer2001@gmail.com')}
         />
       </View>
 

@@ -98,7 +98,7 @@ const WallpaperPreviewScreen = ({
       blurRadius={10}
     >
       <SafeAreaView style={styles.container}>
-        <Toast />
+        <Toast position="top" />
         <View style={styles.header}>
           <Pressable onPress={() => navigation.goBack()}>
             <Icon name="arrow-left" size={24} color={'white'} />
@@ -195,7 +195,7 @@ const WallpaperPreviewScreen = ({
           onPress={() => handleSetWallpaper(imgData.src.original, mode)}
         >
           {loading ? (
-            <ActivityIndicator />
+            <ActivityIndicator color="white" />
           ) : (
             <Text style={{ color: 'white', fontSize: 18, fontWeight: '700' }}>
               Set to{' '}
@@ -265,7 +265,10 @@ const styles = StyleSheet.create({
     borderRadius: 25,
     alignSelf: 'center',
     alignItems: 'center',
+    justifyContent: 'center',
     marginTop: 30,
+    width: 250,
+    height: 62,
   },
 });
 

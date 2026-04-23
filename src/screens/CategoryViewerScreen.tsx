@@ -16,6 +16,7 @@ import { fetchCategoryWallpapers } from '../api';
 import { RootStackParamList } from '../navigation/RootNav';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import Icon from '@react-native-vector-icons/octicons';
+import { SmartImage } from '../components/SmartImage';
 
 type CategoryViewerScreenProps = StackScreenProps<
   RootStackParamList,
@@ -82,7 +83,7 @@ const CategoryViewerScreen = ({
       </View>
       {isLoading ? (
         <View style={styles.loaderContainer}>
-          <ActivityIndicator size={'large'} />
+          <ActivityIndicator size={'large'} color="white" />
         </View>
       ) : error ? (
         <Text>Unable to fetch wallpapers : {error.message}</Text>
@@ -104,7 +105,7 @@ const CategoryViewerScreen = ({
             if (isFetchingNextPage) {
               return (
                 <View style={styles.footerContainer}>
-                  <ActivityIndicator size="large" />
+                  <ActivityIndicator size="large" color="white" />
                 </View>
               );
             }
@@ -125,7 +126,10 @@ const CategoryViewerScreen = ({
                 navigation.navigate('ViewerScreen', { imgData: item })
               }
             >
-              <Image source={{ uri: item.src.portrait }} style={styles.image} />
+              <SmartImage
+                source={{ uri: item.src.portrait }}
+                style={styles.image}
+              />
             </Pressable>
           )}
         />
