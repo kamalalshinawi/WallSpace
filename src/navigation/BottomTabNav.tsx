@@ -14,8 +14,9 @@ export type bottomTabParamList = {
   Profile: undefined;
 };
 
+const BottomTab = createBottomTabNavigator<bottomTabParamList>();
+
 export const BottomTabNav = () => {
-  const BottomTab = createBottomTabNavigator<bottomTabParamList>();
   const insets = useSafeAreaInsets();
   return (
     <BottomTab.Navigator
@@ -26,7 +27,8 @@ export const BottomTabNav = () => {
         tabBarStyle: {
           backgroundColor: '#121212',
           borderColor: '#121212',
-          paddingBottom: Platform.OS === 'android' ? insets.bottom + 60 : 30,
+          height: insets.bottom + 60,
+          paddingTop: 10
         },
       }}
     >

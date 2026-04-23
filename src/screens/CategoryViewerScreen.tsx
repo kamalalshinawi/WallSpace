@@ -8,6 +8,7 @@ import {
   Image,
   Dimensions,
   TouchableOpacity,
+  Platform,
 } from 'react-native';
 import React, { useRef, useState } from 'react';
 import { StackScreenProps } from '@react-navigation/stack';
@@ -64,12 +65,12 @@ const CategoryViewerScreen = ({
 
   const wallpapers = data
     ? Array.from(
-        new Map(
-          data.pages
-            .flatMap(page => page.photos)
-            .map(photo => [photo.id, photo]),
-        ).values(),
-      )
+      new Map(
+        data.pages
+          .flatMap(page => page.photos)
+          .map(photo => [photo.id, photo]),
+      ).values(),
+    )
     : [];
 
   return (
@@ -186,7 +187,7 @@ const styles = StyleSheet.create({
   },
   backToTop: {
     position: 'absolute',
-    bottom: 30,
+    bottom: Platform.OS === 'ios' ? 40 : 60,
     right: 20,
     backgroundColor: '#000', // Or your app's primary color
     width: 50,

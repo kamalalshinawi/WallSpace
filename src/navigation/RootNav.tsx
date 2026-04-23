@@ -23,8 +23,9 @@ export type RootStackParamList = {
   SplashScreen: undefined;
 };
 
+const Stack = createStackNavigator<RootStackParamList>();
+
 const RootNav = () => {
-  const Stack = createStackNavigator<RootStackParamList>();
   return (
     <Stack.Navigator
       initialRouteName="SplashScreen"

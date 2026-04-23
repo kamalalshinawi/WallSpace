@@ -59,12 +59,12 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
 
   const wallpapers = data
     ? Array.from(
-        new Map(
-          data.pages
-            .flatMap(page => page.photos)
-            .map(photo => [photo.id, photo]),
-        ).values(),
-      )
+      new Map(
+        data.pages
+          .flatMap(page => page.photos)
+          .map(photo => [photo.id, photo]),
+      ).values(),
+    )
     : [];
 
   return (
@@ -75,7 +75,7 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
       </View>
 
       {/* Section Title */}
-      <Text style={styles.sectionTitle}>Trending</Text>
+      <Text style={styles.sectionTitle}>Trending Now</Text>
 
       {isLoading ? (
         <ActivityIndicator size={'large'} color="white" />
