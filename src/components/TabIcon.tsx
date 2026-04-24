@@ -1,7 +1,7 @@
 import { StyleSheet, View } from 'react-native';
-import Icon from '@react-native-vector-icons/octicons';
+import Icon, { OcticonsIconName } from '@react-native-vector-icons/octicons';
 
-export const TabIcon = ({ focused, icon }: { focused: boolean; icon: string }) => {
+export const TabIcon = ({ focused, icon }: { focused: boolean; icon: OcticonsIconName }) => {
   return (
     <View style={styles.unfocusedTab}>
       <Icon name={icon} color={focused ? '#fff' : '#666666'} size={24} />
