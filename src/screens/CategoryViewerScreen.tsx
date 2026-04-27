@@ -163,7 +163,7 @@ const styles = StyleSheet.create({
     fontSize: 22,
     fontWeight: 'bold',
     color: 'white',
-    textAlign: 'center',
+    // textAlign: 'center',
     flex: 1,
     paddingRight: 24,
   },

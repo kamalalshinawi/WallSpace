@@ -72,13 +72,15 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
       {/* Header */}
       <View style={styles.header}>
         <Text style={styles.headerTitle}>WallSpace</Text>
+        <Octicons name="search" size={20} color="white" onPress={() => navigation.getParent()?.navigate('SearchScreen')} />
       </View>
 
       {/* Section Title */}
-      <Text style={styles.sectionTitle}>Trending Now</Text>
+      <Text style={styles.sectionTitle}>Trending Now 🔥</Text>
 
       {isLoading ? (
-        <ActivityIndicator size={'large'} color="white" />
+        <View style={styles.loaderContainer}>
+          <ActivityIndicator size={'large'} color="white" /></View>
       ) : error ? (
         <Text>Unable to fetch wallpapers : {error.message}</Text>
       ) : (
@@ -152,18 +154,25 @@ const styles = StyleSheet.create({
   },
   header: {
     paddingVertical: 15,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
   },
   headerTitle: {
     fontSize: 22,
     fontWeight: 'bold',
     color: 'white',
-    textAlign: 'center',
   },
   sectionTitle: {
-    fontSize: 18,
-    color: 'white',
+    fontSize: 16,
+    color: '#bbbbbb',
     marginBottom: 15,
     fontWeight: 'bold',
+  },
+  loaderContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center'
   },
   image: {
     width: IMAGE_WIDTH,

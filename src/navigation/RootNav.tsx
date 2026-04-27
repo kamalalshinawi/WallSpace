@@ -6,6 +6,7 @@ import CategoryViewerScreen from '../screens/CategoryViewerScreen';
 import { AboutScreen } from '../screens/AboutScreen';
 import WallpaperPreviewScreen from '../screens/WallpaperPreviewScreen';
 import SplashScreen from '../screens/SplashScreen';
+import { SearchScreen } from '../screens/SearchScreen';
 
 export type RootStackParamList = {
   BottomTabNav: undefined;
@@ -21,6 +22,7 @@ export type RootStackParamList = {
     mode: 'home' | 'lock' | 'both';
   };
   SplashScreen: undefined;
+  SearchScreen: undefined;
 };
 
 const Stack = createStackNavigator<RootStackParamList>();
@@ -46,6 +48,7 @@ const RootNav = () => {
         name="WallpaperPreviewScreen"
         component={WallpaperPreviewScreen}
       />
+      <Stack.Screen name="SearchScreen" component={SearchScreen} />
     </Stack.Navigator>
   );
 };

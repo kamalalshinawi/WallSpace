@@ -72,7 +72,6 @@ const styles = StyleSheet.create({
     fontSize: 22,
     fontWeight: 'bold',
     color: 'white',
-    textAlign: 'center',
   },
   section: {
     marginBottom: 25,
