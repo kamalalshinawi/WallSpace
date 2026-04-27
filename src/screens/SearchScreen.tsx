@@ -46,7 +46,15 @@ export const SearchScreen = ({ navigation, route }: SearchScreenProps) => {
     });
 
     const listRef = useRef<FlatList>(null);
+    const inputRef = useRef<TextInput>(null);
     const [showBtn, setShowBtn] = useState(false);
+
+    useEffect(() => {
+        const timer = setTimeout(() => {
+            inputRef.current?.focus();
+        }, 100);
+        return () => clearTimeout(timer);
+    }, []);
 
     const scrollToTop = () => {
         listRef.current?.scrollToOffset({ offset: 0, animated: true });
@@ -74,6 +82,7 @@ export const SearchScreen = ({ navigation, route }: SearchScreenProps) => {
                 <View style={styles.searchInputContainer}>
                     <Octicons name="search" size={16} color={'#999'} />
                     <TextInput
+                        ref={inputRef}
                         placeholder="Search wallpapers..."
                         placeholderTextColor="#999"
                         style={styles.searchInput}
