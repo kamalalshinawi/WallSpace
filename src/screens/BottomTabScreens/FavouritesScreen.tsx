@@ -4,17 +4,19 @@ import {
   StyleSheet,
   FlatList,
   Pressable,
-  Image,
   Dimensions,
+  Alert,
 } from 'react-native';
 import React from 'react';
-import { useSelector } from 'react-redux';
+import { useDispatch, useSelector } from 'react-redux';
 import { IStore } from '../../store';
 import { BottomTabScreenProps } from '@react-navigation/bottom-tabs';
 import { bottomTabParamList } from '../../navigation/BottomTabNav';
 import { EmptyFavourites } from '../../components/EmptyFavourites';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { SmartImage } from '../../components/SmartImage';
+import Octicons from '@react-native-vector-icons/octicons';
+import { clearAllFav } from '../../store/slices/FavWallpaper';
 
 const IMAGE_WIDTH = Dimensions.get('window').width / 2 - 30;
 
@@ -27,11 +29,29 @@ const FavouritesScreen = ({ navigation }: FavouritesScreenProps) => {
   const { wallpaperList } = useSelector(
     (state: IStore) => state.FavWallpaperReducer,
   );
+  const dispatch = useDispatch();
+
+  const handleClearAll = () => {
+    Alert.alert(
+      'Clear All Favourites',
+      'Are you sure you want to remove all items from your favourites?',
+      [
+        { text: 'Cancel', style: 'cancel' },
+        {
+          text: 'Remove All',
+          style: 'destructive',
+          onPress: () => dispatch(clearAllFav())
+        },
+      ]
+    );
+  };
+
   return (
     <SafeAreaView style={styles.container} edges={['top']}>
       {/* Header */}
       <View style={styles.header}>
         <Text style={styles.headerTitle}>Favourites</Text>
+        {wallpaperList.length > 0 && <Octicons name='trash' size={20} color="white" onPress={handleClearAll} />}
       </View>
       <FlatList
         data={wallpaperList}
@@ -67,12 +87,14 @@ const styles = StyleSheet.create({
   },
   header: {
     paddingVertical: 15,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
   },
   headerTitle: {
     fontSize: 22,
     fontWeight: 'bold',
     color: 'white',
-    // textAlign: 'center',
   },
   image: {
     width: IMAGE_WIDTH,

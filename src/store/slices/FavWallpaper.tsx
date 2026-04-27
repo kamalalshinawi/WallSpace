@@ -28,8 +28,11 @@ const FavWallpaperSlice = createSlice({
         photo => photo.id !== action.payload,
       );
     },
+    clearAllFav(state) {
+      state.wallpaperList = [];
+    },
   },
 });
 
-export const { RemoveFromFav, addToFav } = FavWallpaperSlice.actions;
+export const { RemoveFromFav, addToFav, clearAllFav } = FavWallpaperSlice.actions;
 export const FavWallpaperReducer = FavWallpaperSlice.reducer;
