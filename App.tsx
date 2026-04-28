@@ -9,7 +9,6 @@ import { PersistGate } from 'redux-persist/integration/react';
 import { useNetwork } from './src/hooks/useNetwork';
 import { setupReactQueryOnlineManager } from './src/utils/ReactQueryOnlineManager';
 import { useEffect } from 'react';
-import Toast from 'react-native-toast-message';
 
 const queryClient = new QueryClient();
 
@@ -50,13 +49,15 @@ const styles = StyleSheet.create({
     width: '100%',
     backgroundColor: '#FF3B30',
     padding: 12,
+    paddingTop: 40,
     zIndex: 100,
   },
 
   bannerText: {
     color: 'white',
     textAlign: 'center',
-    fontSize: 12,
+    fontSize: 14,
+    fontWeight: '500'
   },
 });
 
