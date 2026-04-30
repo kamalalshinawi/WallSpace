@@ -5,7 +5,7 @@ import { Linking, Platform } from 'react-native';
  * iOS is not handled — in-app review (StoreKit) would be needed for iOS support.
  */
 export const rateApp = () => {
-  const packageName = 'com.wallspace';
+  const packageName = 'com.parag.wallspace';
 
   if (Platform.OS === 'android') {
     // Try native Play Store app first; fall back to browser if not installed

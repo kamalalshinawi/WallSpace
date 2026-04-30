@@ -1,4 +1,4 @@
-package com.wallspace
+package com.parag.wallspace
 
 import android.app.Application
 import com.facebook.react.PackageList

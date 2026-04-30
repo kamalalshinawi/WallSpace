@@ -1,4 +1,4 @@
-package com.wallspace
+package com.parag.wallspace
 import android.os.Bundle
 import com.swmansion.rnscreens.fragment.restoration.RNScreensFragmentFactory
 import com.facebook.react.ReactActivity

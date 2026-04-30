@@ -7,7 +7,8 @@ index 0000000..0d259dd
 +o/classes
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/0e5fd65049a4c92453cd234544aadcee/transformed/classes/classes_dex/classes.dex b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/0e5fd65049a4c92453cd234544aadcee/transformed/classes/classes_dex/classes.dex
 new file mode 100644
-index 0000000..e69de29
+index 0000000..7496212
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/0e5fd65049a4c92453cd234544aadcee/transformed/classes/classes_dex/classes.dex differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/results.bin b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/results.bin
 new file mode 100644
 index 0000000..7ed749e
@@ -17,16 +18,20 @@ index 0000000..7ed749e
 +o/bundleLibRuntimeToDirDebug
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/codeoozereactnativewallpapermanager/BuildConfig.dex b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/codeoozereactnativewallpapermanager/BuildConfig.dex
 new file mode 100644
-index 0000000..e69de29
+index 0000000..db995ff
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/codeoozereactnativewallpapermanager/BuildConfig.dex differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.dex b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.dex
 new file mode 100644
-index 0000000..e69de29
+index 0000000..414166e
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.dex differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.dex b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.dex
 new file mode 100644
-index 0000000..e69de29
+index 0000000..9c3d9c7
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.dex differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin
 new file mode 100644
-index 0000000..e69de29
+index 0000000..601f245
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/.transforms/ad6271e8ad92cd110717768243fe3e26/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/generated/source/buildConfig/debug/com/codeoozereactnativewallpapermanager/BuildConfig.java b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/generated/source/buildConfig/debug/com/codeoozereactnativewallpapermanager/BuildConfig.java
 index 52cef87..692a3bb 100644
 --- a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/generated/source/buildConfig/debug/com/codeoozereactnativewallpapermanager/BuildConfig.java
@@ -481,20 +486,22 @@ index 0000000..9e26dfe
 \ No newline at end of file
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar
 new file mode 100644
-index 0000000..e69de29
+index 0000000..9a52b1f
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar
 new file mode 100644
-index 0000000..e69de29
+index 0000000..6f07a90
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt
 new file mode 100644
 index 0000000..e69de29
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
 new file mode 100644
-index 0000000..9383cff
+index 0000000..a3335e0
 --- /dev/null
 +++ b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
 @@ -0,0 +1 @@
-+#Mon Mar 23 12:00:09 IST 2026
++#Wed Apr 29 17:20:49 IST 2026
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml
 new file mode 100644
 index 0000000..fd22ac5
@@ -535,10 +542,12 @@ index 4e3f6e1..f4db0de 100644
 \ No newline at end of file
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/java_res/debug/processDebugJavaRes/out/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/java_res/debug/processDebugJavaRes/out/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module
 new file mode 100644
-index 0000000..e69de29
+index 0000000..9dbc290
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/java_res/debug/processDebugJavaRes/out/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/codeoozereactnativewallpapermanager/BuildConfig.class b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/codeoozereactnativewallpapermanager/BuildConfig.class
 new file mode 100644
-index 0000000..e69de29
+index 0000000..8ba86af
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/codeoozereactnativewallpapermanager/BuildConfig.class differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
 new file mode 100644
 index 0000000..78ac5b8
@@ -606,19 +615,24 @@ index 0000000..08f4ebe
 \ No newline at end of file
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module
 new file mode 100644
-index 0000000..e69de29
+index 0000000..9dbc290
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/codeoozereactnativewallpapermanager/BuildConfig.class b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/codeoozereactnativewallpapermanager/BuildConfig.class
 new file mode 100644
-index 0000000..e69de29
+index 0000000..8ba86af
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/codeoozereactnativewallpapermanager/BuildConfig.class differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.class b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.class
 new file mode 100644
-index 0000000..e69de29
+index 0000000..c718280
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.class differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.class b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.class
 new file mode 100644
-index 0000000..e69de29
+index 0000000..f2a478b
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.class differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar
 new file mode 100644
-index 0000000..e69de29
+index 0000000..707ca1f
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
 new file mode 100644
 index 0000000..8c0f129
@@ -626,6 +640,96 @@ index 0000000..8c0f129
 +++ b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
 @@ -0,0 +1 @@
 +com.codeoozereactnativewallpapermanager
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab
+index 0e2b03a..e201c4f 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream
+index 88dd588..bec4dcb 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream.len
+index 51ae757..f6eb835 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.keystream.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.values.at
+index 3f842b7..9157e69 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i
+index 810740b..0ea1e37 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/inputs/source-to-output.tab_i differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab
+index d03e3f7..5df1ccc 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream
+index 6536af4..0751ce3 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream.len
+index 5024611..a61023e 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.keystream.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.values.at
+index 8f28327..fc0e221 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-attributes.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab
+index 20a5407..bbbc179 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream
+index 6536af4..0751ce3 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream.len
+index 5024611..a61023e 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.keystream.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.values.at
+index aa18fd1..81c09d2 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/class-fq-name-to-source.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab
+index cc01123..bbbc179 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream
+index 2859747..edb8528 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream.len
+index 5024611..a61023e 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.keystream.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.values.at
+index aa18fd1..81c09d2 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/internal-name-to-source.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab
+index 19fdb25..eba6d4d 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream
+index f544c3b..c14889c 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream.len
+index 10d6e6e..b740c76 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.keystream.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.values.at
+index 2496c06..847f99b 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/proto.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab
+index abf8480..8f4676c 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream
+index 88dd588..bec4dcb 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream.len
+index 51ae757..f6eb835 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.keystream.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.values.at
+index 82273c9..055590d 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i
+index 810740b..0ea1e37 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/source-to-classes.tab_i differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab
+index 718b139..f11ebb5 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.values.at
+index 8e1cd0d..6d5c579 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/subtypes.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab
+index 7fedc09..6324450 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.values.at
+index 5f3c981..fdc18fe 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/jvm/kotlin/supertypes.tab.values.at differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/counters.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/counters.tab
 index 26d3b09..2ceb12b 100644
 --- a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/counters.tab
@@ -635,9 +739,67 @@ index 26d3b09..2ceb12b 100644
 +2
  0
 \ No newline at end of file
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab
+index 691ae8c..46c619d 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream
+index 88dd588..bec4dcb 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream.len
+index 51ae757..f6eb835 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.keystream.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.values.at
+index 3e23c2a..7d30a43 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i
+index 514c703..0ea1e37 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/file-to-id.tab_i differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab
+index 64fefb9..75aedd6 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream
+index 6e7a926..100d205 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream.len
+index eb52963..ccfcbf4 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.keystream.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.len
+index 93a595b..01bdaa1 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.values.at
+index aa18fd1..476dea6 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i
+index 6936967..f768a77 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/id-to-file.tab_i differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab
+index 41a059f..2eb8774 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream
+index a5617b1..12b7c63 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream.len
+index 07de306..1d1171e 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.keystream.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.len b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.len
+index f21a5a2..86c9c3e 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.len and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.len differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.values.at b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.values.at
+index e775a4d..9a8b706 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.values.at and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab.values.at differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i
+index 40212e9..a48fc84 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/caches-jvm/lookups/lookups.tab_i differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/last-build.bin b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/last-build.bin
+index d53afa4..168f385 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/last-build.bin and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/cacheable/last-build.bin differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/classpath-snapshot/shrunk-classpath-snapshot.bin b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/classpath-snapshot/shrunk-classpath-snapshot.bin
 new file mode 100644
-index 0000000..e69de29
+index 0000000..d9fbb0a
+Binary files /dev/null and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/classpath-snapshot/shrunk-classpath-snapshot.bin differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/local-state/build-history.bin b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/local-state/build-history.bin
+index b17b5bc..23e537a 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/local-state/build-history.bin and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/kotlin/compileDebugKotlin/local-state/build-history.bin differ
 diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/outputs/logs/manifest-merger-debug-report.txt b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/outputs/logs/manifest-merger-debug-report.txt
 index db4d851..7b6d1dc 100644
 --- a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/outputs/logs/manifest-merger-debug-report.txt
@@ -696,3 +858,15 @@ index db4d851..7b6d1dc 100644
 -		ADDED from D:\Codeooze\react-native-wallpaper-manager\android\src\main\AndroidManifest.xml
 -		INJECTED from D:\Codeooze\react-native-wallpaper-manager\android\src\main\AndroidManifest.xml
 +		INJECTED from /Users/paragmer/Documents/WallSpace/node_modules/@codeooze/react-native-wallpaper-manager/android/src/main/AndroidManifest.xml
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin
+index 41ad7c5..4b2eecc 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module
+index 8c840dd..9dbc290 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/META-INF/codeooze_react-native-wallpaper-manager_debug.kotlin_module differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.class b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.class
+index 2132e88..c718280 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.class and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerModule.class differ
+diff --git a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.class b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.class
+index 559cc99..f2a478b 100644
+Binary files a/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.class and b/node_modules/@codeooze/react-native-wallpaper-manager/android/build/tmp/kotlin-classes/debug/com/codeoozereactnativewallpapermanager/ReactNativeWallpaperManagerPackage.class differ
