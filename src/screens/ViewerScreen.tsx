@@ -83,7 +83,7 @@ export const ViewerScreen = ({ navigation, route }: ViewerScreenProps) => {
         Toast.show({
           type: 'success',
           text1: 'Download Complete',
-          text2: 'Wallpaper downloaded successfully',
+          text2: 'Wallpaper saved to gallary!',
         });
       },
       onError: () => {

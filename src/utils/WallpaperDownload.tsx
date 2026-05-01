@@ -1,30 +1,14 @@
-import { PermissionsAndroid, Platform, ToastAndroid } from 'react-native';
 import RNFS from 'react-native-fs';
 import { CameraRoll } from '@react-native-camera-roll/camera-roll';
+import { PermissionsAndroid, Platform } from 'react-native';
 
-const WALLSPACE_DIR = `${RNFS.PicturesDirectoryPath}/WallSpace`;
-
-const createFolderIfNotExists = async () => {
-  const exists = await RNFS.exists(WALLSPACE_DIR);
-
-  if (!exists) {
-    await RNFS.mkdir(WALLSPACE_DIR);
-  }
-};
 
 const requestPermission = async () => {
-  if (Platform.OS === 'android') {
-    if (Platform.Version >= 33) {
-      const granted = await PermissionsAndroid.request(
-        PermissionsAndroid.PERMISSIONS.READ_MEDIA_IMAGES,
-      );
-      return granted === PermissionsAndroid.RESULTS.GRANTED;
-    } else {
-      const granted = await PermissionsAndroid.request(
-        PermissionsAndroid.PERMISSIONS.WRITE_EXTERNAL_STORAGE,
-      );
-      return granted === PermissionsAndroid.RESULTS.GRANTED;
-    }
+  if (Platform.OS === 'android' && Platform.Version < 29) {
+    const granted = await PermissionsAndroid.request(
+      PermissionsAndroid.PERMISSIONS.WRITE_EXTERNAL_STORAGE,
+    );
+    return granted === PermissionsAndroid.RESULTS.GRANTED;
   }
   return true;
 };
@@ -50,13 +34,20 @@ export const downloadWallpaper = async ({
         console.log('Permission denied');
         return;
       }
-      await createFolderIfNotExists();
     }
 
     // 2. Define Paths
     const fileName = `wall_${Date.now()}.jpg`;
     const directory =
-      Platform.OS === 'android' ? WALLSPACE_DIR : RNFS.TemporaryDirectoryPath;
+      Platform.OS === 'android'
+        ? `${RNFS.CachesDirectoryPath}/WallSpace`
+        : `${RNFS.TemporaryDirectoryPath}/WallSpace`;
+
+    // creating folder if doesn't exists
+    const exists = await RNFS.exists(directory);
+    if (!exists) {
+      await RNFS.mkdir(directory);
+    }
     const filePath = `${directory}/${fileName}`;
 
     // 3. Execute Download
