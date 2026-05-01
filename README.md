@@ -1,8 +1,27 @@
+![React Native](https://img.shields.io/badge/React%20Native-0.84-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-Enabled-blue)
+![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-green)
+![License](https://img.shields.io/badge/License-MIT-orange)
+
 # WallSpace 🌌
 
-A premium wallpaper application built with **React Native**, designed to provide a seamless and high-quality browsing experience for stunning wallpapers. Powered by the [Pexels API](https://www.pexels.com/api/).
+A **premium wallpaper experience** built with React Native — fast, smooth, and designed for people who care about aesthetics. Powered by the [Pexels API](https://www.pexels.com/api/).
+
+🔥 Discover high-quality wallpapers  
+⚡ Smooth animations & performance  
+📱 Built for modern mobile devices  
 
 ---
+
+🚧 Currently in active development — feedback from testers is being actively incorporated.
+
+## 📥 Try the App (Closed Testing)
+
+This app is currently in **Google Play Closed Testing**.
+
+If you'd like to try it out, you can join the testing program and install it from the Play Store:
+
+👉 https://play.google.com/apps/testing/com.parag.wallspace
 
 ## ✨ Features
 
@@ -12,6 +31,16 @@ A premium wallpaper application built with **React Native**, designed to provide
 - **Personalized Favourites**: Save your favorite wallpapers locally for quick access anytime.
 - **Offline Ready**: Robust caching and network state management ensure a smooth experience even with spotty connectivity.
 - **Modern UI/UX**: Clean design with smooth animations, haptic feedback, and intuitive navigation.
+
+## 📸 Screenshots
+
+| 🏠 Home Screen | 🔍 Search Screen | 🖼️ Viewer Screen |
+| :---: | :---: | :---: |
+| <img src="./assets/screenshots/HomeScreen.jpg" width="60%" /> | <img src="./assets/screenshots/SearchScreen.jpg" width="60%" /> | <img src="./assets/screenshots/ViewerScreen.jpg" width="60%" /> |
+
+| 📁 Categories | ❤️ Favourites |
+| :---: | :---: |
+| <img src="./assets/screenshots/CategoriesScreen.jpg" width="50%" /> | <img src="./assets/screenshots/FavouritesScreen.jpg" width="50%" /> |
 
 ## 🛠️ Tech Stack
 
