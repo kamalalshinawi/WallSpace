@@ -5,23 +5,21 @@
 
 # WallSpace 🌌
 
-A **premium wallpaper experience** built with React Native — fast, smooth, and designed for people who care about aesthetics. Powered by the [Pexels API](https://www.pexels.com/api/).
+A **modern wallpaper app** built with React Native — fast, smooth, and designed for a premium browsing experience.
 
 🔥 Discover high-quality wallpapers  
 ⚡ Smooth animations & performance  
 📱 Built for modern mobile devices  
 
----
+🚧 Actively developed and improving based on user feedback.
 
-🚧 Currently in active development — feedback from testers is being actively incorporated.
+## 📥 Try the App
 
-## 📥 Try the App (Closed Testing)
-
-This app is currently in **Google Play Closed Testing**.
-
-If you'd like to try it out, you can join the testing program and install it from the Play Store:
+Currently available via **Google Play Closed Testing**:
 
 👉 https://play.google.com/apps/testing/com.parag.wallspace
+
+> Note: Access requires joining the tester program.
 
 ## ✨ Features
 
@@ -42,14 +40,29 @@ If you'd like to try it out, you can join the testing program and install it fro
 | :---: | :---: |
 | <img src="./assets/screenshots/CategoriesScreen.jpg" width="50%" /> | <img src="./assets/screenshots/FavouritesScreen.jpg" width="50%" /> |
 
+## 🎥 Demo
+
+### 🏠 Home Experience
+![Home](./assets/demos/HomeScreen.gif)
+
+### 🔍 Search & Discovery
+![Search](./assets/demos/SearchScreen.gif)
+
+### 🖼️ Wallpaper Viewer
+![Viewer](./assets/demos/ViewerScreen.gif)
+
+### ❤️ Favourites & About
+![Favourites](./assets/demos/Favourites&AboutScreen.gif)
+
 ## 🛠️ Tech Stack
 
-- **Core**: [React Native](https://reactnative.dev/) (v0.84), [TypeScript](https://www.typescriptlang.org/)
-- **State Management**: [Redux Toolkit](https://redux-toolkit.js.org/) & [Redux Persist](https://github.com/rt2zz/redux-persist)
-- **Data Fetching**: [TanStack Query (React Query)](https://tanstack.com/query/latest)
-- **Navigation**: [React Navigation](https://reactnavigation.org/) (Stack & Bottom Tabs)
-- **Styling & UI**: [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/), [Vector Icons](https://github.com/oblador/react-native-vector-icons)
-- **Utilities**: [NetInfo](https://github.com/react-native-netinfo/react-native-netinfo), [Haptic Feedback](https://github.com/mkuczera/react-native-haptic-feedback)
+- React Native (v0.84), TypeScript  
+- Redux Toolkit & Redux Persist  
+- TanStack Query  
+- React Navigation  
+- Reanimated & Vector Icons  
+- Haptic Feedback  
+- NetInfo
 
 ## 📂 Project Structure
 
