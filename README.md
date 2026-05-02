@@ -42,17 +42,13 @@ Currently available via **Google Play Closed Testing**:
 
 ## 🎥 Demo
 
-### 🏠 Home Experience
-![Home](./assets/demos/HomeScreen.gif)
+| 🏠 Home Experience | 🔍 Search & Discovery |
+| :---: | :---: |
+| <img src="./assets/demos/HomeScreen.gif" width="60%"/> | <img src="./assets/demos/SearchScreen.gif" width="60%"/> |
 
-### 🔍 Search & Discovery
-![Search](./assets/demos/SearchScreen.gif)
-
-### 🖼️ Wallpaper Viewer
-![Viewer](./assets/demos/ViewerScreen.gif)
-
-### ❤️ Favourites & About
-![Favourites](./assets/demos/Favourites&AboutScreen.gif)
+| 🖼️ Wallpaper Viewer | ❤️ Favourites & About |
+| :---: | :---: |
+| <img src="./assets/demos/ViewerScreen.gif" width="60%"/> | <img src="./assets/demos/Favourites&AboutScreen.gif" width="60%"/> |
 
 ## 🛠️ Tech Stack
 
