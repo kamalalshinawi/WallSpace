@@ -15,11 +15,9 @@ A **modern wallpaper app** built with React Native — fast, smooth, and designe
 
 ## 📥 Try the App
 
-Currently available via **Google Play Closed Testing**:
+Available now on the **Google Play Store**:
 
-👉 https://play.google.com/apps/testing/com.parag.wallspace
-
-> Note: Access requires joining the tester program.
+👉 https://play.google.com/store/apps/details?id=com.parag.wallspace
 
 ## ✨ Features
 
