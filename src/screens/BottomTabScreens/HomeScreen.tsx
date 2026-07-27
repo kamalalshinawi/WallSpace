@@ -10,7 +10,6 @@ import {
   TouchableOpacity,
 } from 'react-native';
 import React, { useRef, useState } from 'react';
-import { useInfiniteQuery } from '@tanstack/react-query';
 import { fetchTrendingWallpapers } from '../../api';
 import { BottomTabScreenProps } from '@react-navigation/bottom-tabs';
 import { bottomTabParamList } from '../../navigation/BottomTabNav';
@@ -18,6 +17,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNetwork } from '../../hooks/useNetwork';
 import { Octicons } from '@react-native-vector-icons/octicons';
 import { SmartImage } from '../../components/SmartImage';
+import { useWallpaperFeed } from '../../hooks/useWallpaperFeed';
 
 const IMAGE_WIDTH = Dimensions.get('window').width / 2 - 30;
 
@@ -26,22 +26,15 @@ type HomeScreenProps = BottomTabScreenProps<bottomTabParamList, 'Home'>;
 const HomeScreen = ({ navigation }: HomeScreenProps) => {
   const isConnected = useNetwork();
   const {
-    data,
     isLoading,
     error,
     fetchNextPage,
     hasNextPage,
     isFetchingNextPage,
-  } = useInfiniteQuery({
+    wallpapers,
+  } = useWallpaperFeed({
     queryKey: ['trendingWallpapers'],
-    queryFn: ({ pageParam = 1 }) => fetchTrendingWallpapers(pageParam),
-
-    initialPageParam: 1,
-    getNextPageParam: (lastPage, pages) => {
-      if (!lastPage.next_page) return undefined;
-      const url = new URL(lastPage.next_page);
-      return parseInt(url.searchParams.get('page') ?? '1', 10);
-    },
+    fetchPage: fetchTrendingWallpapers,
     enabled: !!isConnected,
   });
 
@@ -56,16 +49,6 @@ const HomeScreen = ({ navigation }: HomeScreenProps) => {
     const offsetY = event.nativeEvent.contentOffset.y;
     setShowBtn(offsetY > 500);
   };
-
-  const wallpapers = data
-    ? Array.from(
-      new Map(
-        data.pages
-          .flatMap(page => page.photos)
-          .map(photo => [photo.id, photo]),
-      ).values(),
-    )
-    : [];
 
   return (
     <SafeAreaView style={styles.container} edges={['top']}>

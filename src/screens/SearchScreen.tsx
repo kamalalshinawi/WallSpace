@@ -5,9 +5,9 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import Octicons from "@react-native-vector-icons/octicons";
 import { SmartImage } from "../components/SmartImage";
 import { useNetwork } from "../hooks/useNetwork";
-import { useInfiniteQuery } from "@tanstack/react-query";
-import { fetchCategoryWallpapers, fetchTrendingWallpapers } from "../api";
+import { fetchCategoryWallpapers } from "../api";
 import { useEffect, useRef, useState } from "react";
+import { useWallpaperFeed } from '../hooks/useWallpaperFeed';
 
 type SearchScreenProps = StackScreenProps<RootStackParamList, 'SearchScreen'>
 const IMAGE_WIDTH = Dimensions.get('window').width / 2 - 30;
@@ -25,23 +25,16 @@ export const SearchScreen = ({ navigation, route }: SearchScreenProps) => {
     }, [searchValue]);
 
     const {
-        data,
         isLoading,
         error,
         fetchNextPage,
         hasNextPage,
         isFetchingNextPage,
-    } = useInfiniteQuery({
+        wallpapers,
+    } = useWallpaperFeed({
         queryKey: ['categoryWallpapers', debouncedValue],
-        queryFn: ({ pageParam = 1 }) =>
-            fetchCategoryWallpapers(debouncedValue, pageParam),
+        fetchPage: page => fetchCategoryWallpapers(debouncedValue, page),
         staleTime: 1000 * 60 * 30,
-        initialPageParam: 1,
-        getNextPageParam: (lastPage, pages) => {
-            if (!lastPage.next_page) return undefined;
-            const url = new URL(lastPage.next_page);
-            return parseInt(url.searchParams.get('page') ?? '1', 10);
-        },
         enabled: !!isConnected && debouncedValue.trim().length > 0,
     });
 
@@ -64,16 +57,6 @@ export const SearchScreen = ({ navigation, route }: SearchScreenProps) => {
         const offsetY = event.nativeEvent.contentOffset.y;
         setShowBtn(offsetY > 500);
     };
-
-    const wallpapers = data
-        ? Array.from(
-            new Map(
-                data.pages
-                    .flatMap(page => page.photos)
-                    .map(photo => [photo.id, photo]),
-            ).values(),
-        )
-        : [];
 
     return (
         <SafeAreaView style={styles.container} edges={['top']}>
