@@ -25,4 +25,5 @@ export type PexelsResponse = {
   page: number;
   per_page: number;
   photos: PexelsPhoto[];
+  next_page?: string;
 };
